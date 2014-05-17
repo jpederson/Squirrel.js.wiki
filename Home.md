@@ -8,7 +8,7 @@ To get started, simply include the plugin after your jQuery library is loaded, a
 
 *****
 
-### [View the Demo](http://squirreljs.com)
+#### [View the Demo](http://squirreljs.com)
 
 *****
 
