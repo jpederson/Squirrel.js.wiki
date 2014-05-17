@@ -6,4 +6,7 @@ To get started, simply include the plugin after your jQuery library is loaded, a
 
     $(".my-form").squirrel();
 
-Check out the demo page (http://squirreljs.com) or post an issue here to suggest new features or report bugs!
+*****
+### [View the Demo](http://squirreljs.com)
+*****
+### Pull Requests Welcome!
