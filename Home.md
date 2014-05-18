@@ -21,6 +21,8 @@ $(".my-form).squirrel( 'init', {
 });
 ```
 
+Here are a few details on the plugin options.
+
 #### `clear_on_submit`
 
 Boolean, set to `true` by default. Instructs the plugin whether or not to clear the sessionStore on submit. Useful if you're trying to have it remember form values from multiple pages, and then clear all at once on the final step.
@@ -38,6 +40,8 @@ You can manually clear the stores using the code snippet below. If you've change
 ```js
 $(".my-form").squirrel( "clear", [options] )
 ```
+
+*****
 
 ### Contributing
 
