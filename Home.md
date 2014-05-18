@@ -10,4 +10,6 @@ $(".my-form").squirrel();
 
 *****
 
-Pull requests welcome!
+### Contributing
+
+Feel free to post an issue or submit a pull request if you find a bug or think things should be different. I'm very open to suggestions and contributions. :smile: 
