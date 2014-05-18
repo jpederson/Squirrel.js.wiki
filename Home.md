@@ -12,10 +12,10 @@ $(".my-form").squirrel();
 
 ### Plugin Options
 
-There are currently only two options available in Squirrel.js.
+Squirrel.js takes two parameters, and there are currently two options available for customization. The first parameter is an action, it should be either `init` or `clear`. If it's neither of those, the plugin defaults to `init`. The second parameter is a JSON object containing the plugin options.
 
 ```js
-$(".my-form).squirrel({
+$(".my-form).squirrel( 'init', {
   clear_on_submit: true,
   storage_key: "squirrel"
 });
@@ -30,6 +30,14 @@ Boolean, set to `true` by default. Instructs the plugin whether or not to clear 
 Defaults to `squirrel`. Used as the key for the sessionStorage item that's created to store all the values from all squirrel forms. Change this if you'd like to set the key to be something specific, or if by some awesome chance you already have a sessionStorage item called 'squirrel' (which, if that's the case, well done, I'm happy to get outta your namespace :smile:)
 
 *****
+
+### Manually Clear Storage
+
+You can manually clear the stores using the code snippet below. If you've changed the `storage_key` option in your implementation, you'll have to make sure you pass the same key into this one, or your object won't be cleared correctly.
+
+```js
+$(".my-form").squirrel( "clear", [options] )
+```
 
 ### Contributing
 
