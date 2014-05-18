@@ -6,9 +6,7 @@ To get started, simply include the plugin after your jQuery library is loaded, a
 $(".my-form").squirrel();
 ```
 
-*****
-
-### [View the Demo](http://squirreljs.com)
+#### [View the Demo](http://squirreljs.com)
 
 *****
 
