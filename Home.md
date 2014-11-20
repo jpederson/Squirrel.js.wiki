@@ -17,7 +17,8 @@ Squirrel.js takes two parameters, and there are currently two options available 
 ```js
 $(".my-form).squirrel( 'init', {
   clear_on_submit: true,
-  storage_key: "squirrel"
+  storage_method: 'session',
+  storage_key: 'squirrel'
 });
 ```
 
@@ -26,6 +27,10 @@ Here are a few details on the plugin options.
 #### `clear_on_submit`
 
 Boolean, set to `true` by default. Instructs the plugin whether or not to clear the sessionStore on submit. Useful if you're trying to have it remember form values from multiple pages, and then clear all at once on the final step.
+
+#### `storage_method`
+
+Set to either `session` or `local` to select the storage method you'd like to use (sessionStorage or localStorage). By default, the plugin uses `session` - hence the data clearing when the browser window closes. Set to `local` if you'd like data to persist through browser restarts.
 
 #### `storage_key`
 
