@@ -40,7 +40,7 @@ Defaults to `squirrel`. Used as the key for the sessionStorage item that's creat
 
 ### Manually Clear Storage
 
-You can manually clear the stores using the code snippet below. If you've changed the `storage_key` option in your implementation, you'll have to make sure you pass the same key into this one, or your object won't be cleared correctly.
+You can manually clear the stores using the code snippet below. If you've changed the `storage_key` or `storage_method` options in your implementation, you'll have to make sure you pass the same key into this one, or your object won't be cleared correctly.
 
 ```js
 $(".my-form").squirrel( "clear", [options] )
