@@ -3,7 +3,7 @@
 To get started, simply include the plugin after your jQuery library is loaded, and add a class of `squirrel` to your form. The plugin does its own bindings for that class, otherwise you can set it up to target your forms using the code below:
 
 ```js
-$(".my-form").squirrel();
+$('.my-form').squirrel();
 ```
 
 #### [View the Demo](http://squirreljs.com)
@@ -15,7 +15,7 @@ $(".my-form").squirrel();
 Squirrel.js takes two parameters, and there are currently two options available for customization. The first parameter is an action, it should be either `init` or `clear`. If it's neither of those, the plugin defaults to `init`. The second parameter is a JSON object containing the plugin options.
 
 ```js
-$(".my-form).squirrel( 'init', {
+$('.my-form').squirrel( 'init', {
   clear_on_submit: true,
   storage_method: 'session',
   storage_key: 'squirrel'
@@ -43,7 +43,7 @@ Defaults to `squirrel`. Used as the key for the sessionStorage item that's creat
 You can manually clear the stores using the code snippet below. If you've changed the `storage_key` or `storage_method` options in your implementation, you'll have to make sure you pass the same key into this one, or your object won't be cleared correctly.
 
 ```js
-$(".my-form").squirrel( "clear", [options] )
+$('.my-form').squirrel( 'clear', [options] )
 ```
 
 *****
