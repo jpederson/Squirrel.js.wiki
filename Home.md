@@ -6,6 +6,8 @@ To get started, simply include the plugin after your jQuery library is loaded, a
 $('.my-form').squirrel();
 ```
 
+Additionally, you may specify a data attribute of `data-squirrel` with the value you intend to use in the `storage_key` option. This enables you to have multiple forms with the same input name, but have them stored separately if you change the data attribute.
+
 #### [View the Demo](http://squirreljs.com)
 
 *****
