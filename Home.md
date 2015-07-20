@@ -50,6 +50,12 @@ $('.my-form').squirrel( 'clear', [options] )
 
 *****
 
+### Notes
+
+- Ignore a field by simply add a class of `squirrel-ignore` - the plugin won't save any values that are typed into that field.
+
+*****
+
 ### Contributing
 
 Feel free to post an issue or submit a pull request if you find a bug or think things should be different. I'm very open to suggestions and contributions. :smile: 
