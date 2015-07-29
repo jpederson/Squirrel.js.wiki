@@ -14,7 +14,7 @@ Additionally, you may simply specify a `data-squirrel` attribute to your form wi
 
 ### Plugin Options
 
-Squirrel.js takes two parameters, and there are currently two options available for customization. The first parameter is an action, it should be either `init` or `clear`. If it's neither of those, the plugin defaults to `init`. The second parameter is a JSON object containing the plugin options.
+Squirrel.js takes two parameters, and there are currently three options available for customization. The first parameter is an action, it should be either `init` or `clear`. If it's neither of those, the plugin defaults to `init`. The second parameter is a JSON object containing the plugin options.
 
 ```js
 $('.my-form').squirrel( 'init', {
