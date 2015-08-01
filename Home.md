@@ -8,6 +8,8 @@ $('.my-form').squirrel();
 
 Additionally, you may simply specify a `data-squirrel` attribute to your form with its value set to your desired `storage_key` value. This way, you can have several forms with the same input names, and they'll be stored separately in local/sessionStorage.
 
+By default the plugin will bind an element based on the `name` attribute the element, though if a `name` attribute doesn't exist it will use the `id` attribute instead. If neither these attributes exist then the element is not stored.
+
 #### [View the Demo](http://squirreljs.com)
 
 *****
