@@ -50,6 +50,19 @@ You can manually clear the stores using the code snippet below. If you've change
 $('.my-form').squirrel( 'clear', [options] )
 ```
 
+### Stop Monitoring
+
+You can stop monitoring a form using the code snippet below. This will close all events that are bound to a form, therefore the plugin will stop saving values. To restart, simply initialize the plugin again for the form.
+
+#### Stop
+```js
+$('.my-form').squirrel( 'stop' )
+```
+
+#### Start
+```js
+$('.my-form').squirrel( )
+```
 *****
 
 ### Notes
